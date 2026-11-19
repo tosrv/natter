@@ -7,8 +7,6 @@
 
 A real-time 1:1 chat app built as a learning project in **real-time systems and concurrency**: a Go backend with WebSockets and PostgreSQL, a React frontend, and a CI → registry → auto-deploy pipeline.
 
-**Live demo:** <https://chat.rahmattomy.com> — sign in with Google, or continue as a guest to message the developer.
-
 ![natter chat, light theme](docs/screenshots/chat-light-desktop.png)
 
 ## Features
